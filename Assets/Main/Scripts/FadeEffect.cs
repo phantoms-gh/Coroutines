@@ -6,7 +6,7 @@ using System.Collections;
 public class FadeEffect : MonoBehaviour
 {
     public Image fadeImage;
-    public float fadeDuration = 1f;
+    public float fadeDuration = 1.5f;
     public string nextSceneName = "ActualGame";
 
     void Start()
